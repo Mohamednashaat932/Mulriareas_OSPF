@@ -125,5 +125,5 @@ ping [destination-ip]
 
 ## 👤 Author
 
-**Muhamed** — Network Engineering Student  
+**Muhamed** — Network Engineer
 Cisco Packet Tracer | OSPF | Multi-Area Design
